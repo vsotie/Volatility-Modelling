@@ -1,8 +1,8 @@
-# Heston and Dupire Coursework Project
+# Implied Volatility, Heston and Dupire Project
 
 ## Introduction
 
-This repository contains a Python coursework project for modelling and pricing options with the Heston stochastic volatility model and a Dupire local volatility model derived from it. The code simulates Heston asset paths, builds option price and implied volatility surfaces, constructs a Dupire local volatility surface, reprices an off-grid option, and compares the Heston, Dupire, and calibrated Heston results.
+This repository contains a Python project for modelling and pricing options with the Heston stochastic volatility model and a Dupire local volatility model derived from it. The code simulates Heston asset paths, builds option price and implied volatility surfaces, constructs a Dupire local volatility surface, reprices an off-grid option, and compares the Heston, Dupire, and calibrated Heston results.
 
 The project is organised around a single executable workflow in the source folder, with supporting model and utility code separated for clarity.
 
